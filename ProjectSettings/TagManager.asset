@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - RealHand
+  - ArmUnder
+  - Smooth
+  - Ground
+  - PlayerHitbox
+  - Hurtbox
+  - M_Hurtbox
+  - AttachPoint
+  - StickObjectStop
+  - P_Hurtbox
+  - Item
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Player
+  - Water
+  - UI
+  - ArmCanNotGo
+  - PlayerPhil
+  - PlayersHitBox
+  - Enemy
+  - ArmColiderWithPointer
+  - StickObjectStop
+  - StickPoint
+  - P_Hurtbox
+  - Item
+  - EnemyCol
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Backrounds
+    uniqueID: 3088470059
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: ShadowLayer
+    uniqueID: 1899975765
+    locked: 0
+  - name: FrontArmLayer
+    uniqueID: 4260329699
+    locked: 0
+  - name: World
+    uniqueID: 1389345525
+    locked: 0
+  - name: UI
+    uniqueID: 3173274153
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  - ShadowLayer
+  - FirstArmLayer

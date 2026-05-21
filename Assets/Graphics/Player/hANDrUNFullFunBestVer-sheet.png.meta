@@ -1,0 +1,1222 @@
+fileFormatVersion: 2
+guid: 1e711ddea78d1b744940738302a25d8c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -134132124229047301
+    second: hANDrUNFullFunBestVer-sheet_0
+  - first:
+      213: -544602627131075596
+    second: hANDrUNFullFunBestVer-sheet_1
+  - first:
+      213: -6982837603543976219
+    second: hANDrUNFullFunBestVer-sheet_2
+  - first:
+      213: 3204207572280061249
+    second: hANDrUNFullFunBestVer-sheet_3
+  - first:
+      213: 8395863628167099478
+    second: hANDrUNFullFunBestVer-sheet_4
+  - first:
+      213: 6552873290576028488
+    second: hANDrUNFullFunBestVer-sheet_5
+  - first:
+      213: -3854929232137543850
+    second: hANDrUNFullFunBestVer-sheet_6
+  - first:
+      213: -4216647680031127378
+    second: hANDrUNFullFunBestVer-sheet_7
+  - first:
+      213: 116335255292348922
+    second: hANDrUNFullFunBestVer-sheet_8
+  - first:
+      213: 2199289698062679643
+    second: hANDrUNFullFunBestVer-sheet_9
+  - first:
+      213: -5499144056269667916
+    second: hANDrUNFullFunBestVer-sheet_10
+  - first:
+      213: 3562842335685248834
+    second: hANDrUNFullFunBestVer-sheet_11
+  - first:
+      213: -4998780951440215892
+    second: hANDrUNFullFunBestVer-sheet_12
+  - first:
+      213: -6853246380285885047
+    second: hANDrUNFullFunBestVer-sheet_13
+  - first:
+      213: 6736505980735502215
+    second: hANDrUNFullFunBestVer-sheet_14
+  - first:
+      213: -578178607963758022
+    second: hANDrUNFullFunBestVer-sheet_15
+  - first:
+      213: -5860379569953404414
+    second: hANDrUNFullFunBestVer-sheet_16
+  - first:
+      213: -4066316542002196720
+    second: hANDrUNFullFunBestVer-sheet_17
+  - first:
+      213: -6781760342503204523
+    second: hANDrUNFullFunBestVer-sheet_18
+  - first:
+      213: 1501366961083098124
+    second: hANDrUNFullFunBestVer-sheet_19
+  - first:
+      213: -8011041165307762920
+    second: hANDrUNFullFunBestVer-sheet_20
+  - first:
+      213: 3092385098993045418
+    second: hANDrUNFullFunBestVer-sheet_21
+  - first:
+      213: -482652872637540895
+    second: hANDrUNFullFunBestVer-sheet_22
+  - first:
+      213: 8260225686639838767
+    second: hANDrUNFullFunBestVer-sheet_23
+  - first:
+      213: -5516686826302030942
+    second: hANDrUNFullFunBestVer-sheet_24
+  - first:
+      213: 2179295779213915060
+    second: hANDrUNFullFunBestVer-sheet_25
+  - first:
+      213: 1817612553198109020
+    second: hANDrUNFullFunBestVer-sheet_26
+  - first:
+      213: -6357502533948482292
+    second: hANDrUNFullFunBestVer-sheet_27
+  - first:
+      213: -5847568044052830101
+    second: hANDrUNFullFunBestVer-sheet_28
+  - first:
+      213: -5757940011824029368
+    second: hANDrUNFullFunBestVer-sheet_29
+  - first:
+      213: -502878739505607601
+    second: hANDrUNFullFunBestVer-sheet_30
+  - first:
+      213: -2329386813993775348
+    second: hANDrUNFullFunBestVer-sheet_31
+  - first:
+      213: -125002548881006079
+    second: hANDrUNFullFunBestVer-sheet_32
+  - first:
+      213: -8221383524679403675
+    second: hANDrUNFullFunBestVer-sheet_33
+  - first:
+      213: 1217161066403076847
+    second: hANDrUNFullFunBestVer-sheet_34
+  - first:
+      213: -6323636918332938105
+    second: hANDrUNFullFunBestVer-sheet_35
+  - first:
+      213: 1701307582501862240
+    second: hANDrUNFullFunBestVer-sheet_36
+  - first:
+      213: 6747282584551328780
+    second: hANDrUNFullFunBestVer-sheet_37
+  - first:
+      213: -8040731493697382289
+    second: hANDrUNFullFunBestVer-sheet_38
+  - first:
+      213: 4626529492558431653
+    second: hANDrUNFullFunBestVer-sheet_39
+  - first:
+      213: 6446477881670463696
+    second: hANDrUNFullFunBestVer-sheet_40
+  - first:
+      213: -2320745199041800069
+    second: hANDrUNFullFunBestVer-sheet_41
+  - first:
+      213: 7176490963890985543
+    second: hANDrUNFullFunBestVer-sheet_42
+  - first:
+      213: 8970561094796774338
+    second: hANDrUNFullFunBestVer-sheet_43
+  - first:
+      213: -5480568766934616031
+    second: hANDrUNFullFunBestVer-sheet_44
+  - first:
+      213: 8664537849385735379
+    second: hANDrUNFullFunBestVer-sheet_45
+  - first:
+      213: 4117969779032129427
+    second: hANDrUNFullFunBestVer-sheet_46
+  - first:
+      213: -8707049853587102022
+    second: hANDrUNFullFunBestVer-sheet_47
+  - first:
+      213: 2061670790202492977
+    second: hANDrUNFullFunBestVer-sheet_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfbeb5e2b87732ef0800000000000000
+      internalID: -134132124229047301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f39b1acbce2178f0800000000000000
+      internalID: -544602627131075596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6758c323af71f90800000000000000
+      internalID: -6982837603543976219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14dae547fc1a77c20800000000000000
+      internalID: 3204207572280061249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654b5839c79148470800000000000000
+      internalID: 8395863628167099478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843ede60a8b70fa50800000000000000
+      internalID: 6552873290576028488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f1c24a94a808ac0800000000000000
+      internalID: -3854929232137543850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea805c896457b75c0800000000000000
+      internalID: -4216647680031127378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af90e8e5c4e4d9100800000000000000
+      internalID: 116335255292348922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5eb33bf352758e10800000000000000
+      internalID: 2199289698062679643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b18855dd9d1fa3b0800000000000000
+      internalID: -5499144056269667916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2470e314a32c17130800000000000000
+      internalID: 3562842335685248834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca0ba679533c0aab0800000000000000
+      internalID: -4998780951440215892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98504d82ab064e0a0800000000000000
+      internalID: -6853246380285885047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787b8097f70ec7d50800000000000000
+      internalID: 6736505980735502215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32279f8e95e9f7f0800000000000000
+      internalID: -578178607963758022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a88fba4dfbbaea0800000000000000
+      internalID: -5860379569953404414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f0aa936aa8197c0800000000000000
+      internalID: -4066316542002196720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_18
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559d34956e852e1a0800000000000000
+      internalID: -6781760342503204523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_19
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04add8eb4de5d410800000000000000
+      internalID: 1501366961083098124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817acc4218013d090800000000000000
+      internalID: -8011041165307762920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_21
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf01360ddb5aea20800000000000000
+      internalID: 3092385098993045418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_22
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e51e9005c54d49f0800000000000000
+      internalID: -482652872637540895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_23
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2689b85f7732a270800000000000000
+      internalID: 8260225686639838767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_24
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2abb0356f8ac073b0800000000000000
+      internalID: -5516686826302030942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_25
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3bd8cf6f96e3e10800000000000000
+      internalID: 2179295779213915060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_26
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c510aacacf4793910800000000000000
+      internalID: 1817612553198109020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0dda5df02d95c7a0800000000000000
+      internalID: -6357502533948482292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_28
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b682e4e78d349dea0800000000000000
+      internalID: -5847568044052830101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_29
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841683de010b710b0800000000000000
+      internalID: -5757940011824029368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_30
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c0ca6637a6509f0800000000000000
+      internalID: -502878739505607601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_31
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f0c67c80b5cafd0800000000000000
+      internalID: -2329386813993775348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_32
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102ede518d6e34ef0800000000000000
+      internalID: -125002548881006079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_33
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5673c393e37c7ed80800000000000000
+      internalID: -8221383524679403675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea14658a8934e010800000000000000
+      internalID: 1217161066403076847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_35
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78828321abded38a0800000000000000
+      internalID: -6323636918332938105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_36
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06bb3bc7b324c9710800000000000000
+      internalID: 1701307582501862240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_37
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c8c5313c923ad50800000000000000
+      internalID: 6747282584551328780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_38
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f681fdfde45996090800000000000000
+      internalID: -8040731493697382289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_39
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a540d2af0cb43040800000000000000
+      internalID: 4626529492558431653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hANDrUNFullFunBestVer-sheet_40
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.7, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0716d7a7d767950800000000000000
+      internalID: 6446477881670463696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4929c515bb0ee954b80b0ec90417528a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.699999988079071,"y":0.10000000149011612},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      hANDrUNFullFunBestVer-sheet_0: -134132124229047301
+      hANDrUNFullFunBestVer-sheet_1: -544602627131075596
+      hANDrUNFullFunBestVer-sheet_10: -5499144056269667916
+      hANDrUNFullFunBestVer-sheet_11: 3562842335685248834
+      hANDrUNFullFunBestVer-sheet_12: -4998780951440215892
+      hANDrUNFullFunBestVer-sheet_13: -6853246380285885047
+      hANDrUNFullFunBestVer-sheet_14: 6736505980735502215
+      hANDrUNFullFunBestVer-sheet_15: -578178607963758022
+      hANDrUNFullFunBestVer-sheet_16: -5860379569953404414
+      hANDrUNFullFunBestVer-sheet_17: -4066316542002196720
+      hANDrUNFullFunBestVer-sheet_18: -6781760342503204523
+      hANDrUNFullFunBestVer-sheet_19: 1501366961083098124
+      hANDrUNFullFunBestVer-sheet_2: -6982837603543976219
+      hANDrUNFullFunBestVer-sheet_20: -8011041165307762920
+      hANDrUNFullFunBestVer-sheet_21: 3092385098993045418
+      hANDrUNFullFunBestVer-sheet_22: -482652872637540895
+      hANDrUNFullFunBestVer-sheet_23: 8260225686639838767
+      hANDrUNFullFunBestVer-sheet_24: -5516686826302030942
+      hANDrUNFullFunBestVer-sheet_25: 2179295779213915060
+      hANDrUNFullFunBestVer-sheet_26: 1817612553198109020
+      hANDrUNFullFunBestVer-sheet_27: -6357502533948482292
+      hANDrUNFullFunBestVer-sheet_28: -5847568044052830101
+      hANDrUNFullFunBestVer-sheet_29: -5757940011824029368
+      hANDrUNFullFunBestVer-sheet_3: 3204207572280061249
+      hANDrUNFullFunBestVer-sheet_30: -502878739505607601
+      hANDrUNFullFunBestVer-sheet_31: -2329386813993775348
+      hANDrUNFullFunBestVer-sheet_32: -125002548881006079
+      hANDrUNFullFunBestVer-sheet_33: -8221383524679403675
+      hANDrUNFullFunBestVer-sheet_34: 1217161066403076847
+      hANDrUNFullFunBestVer-sheet_35: -6323636918332938105
+      hANDrUNFullFunBestVer-sheet_36: 1701307582501862240
+      hANDrUNFullFunBestVer-sheet_37: 6747282584551328780
+      hANDrUNFullFunBestVer-sheet_38: -8040731493697382289
+      hANDrUNFullFunBestVer-sheet_39: 4626529492558431653
+      hANDrUNFullFunBestVer-sheet_4: 8395863628167099478
+      hANDrUNFullFunBestVer-sheet_40: 6446477881670463696
+      hANDrUNFullFunBestVer-sheet_5: 6552873290576028488
+      hANDrUNFullFunBestVer-sheet_6: -3854929232137543850
+      hANDrUNFullFunBestVer-sheet_7: -4216647680031127378
+      hANDrUNFullFunBestVer-sheet_8: 116335255292348922
+      hANDrUNFullFunBestVer-sheet_9: 2199289698062679643
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
